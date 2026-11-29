@@ -1,61 +1,109 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="23612" tvg-name="WC┃ ASTRO CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ ASTRO CRICKET HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809382.m3u8
-#EXTINF:-1 tvg-id="23613" tvg-name="WC┃ STAR SPORTS 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ STAR SPORTS 1 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809383.m3u8
-#EXTINF:-1 tvg-id="23614" tvg-name="WC┃ STAR SPORTS 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ STAR SPORTS 2 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809384.m3u8
-#EXTINF:-1 tvg-id="23615" tvg-name="WC┃ SPORTS 18 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SPORTS 18 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809385.m3u8
-#EXTINF:-1 tvg-id="23616" tvg-name="WC┃ WILLOW CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ WILLOW CRICKET HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809386.m3u8
-#EXTINF:-1 tvg-id="23617" tvg-name="WC┃ WILLOW CRICKET EXTRA HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ WILLOW CRICKET EXTRA HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809387.m3u8
-#EXTINF:-1 tvg-id="23618" tvg-name="WC┃ ATN SPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ ATN SPORTS HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809388.m3u8
-#EXTINF:-1 tvg-id="23619" tvg-name="WC┃ FOX CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ FOX CRICKET HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809389.m3u8
-#EXTINF:-1 tvg-id="23620" tvg-name="WC┃ SKY SPORTS CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SKY SPORTS CRICKET HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809390.m3u8
-#EXTINF:-1 tvg-id="23621" tvg-name="WC┃ SKY SPORT 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SKY SPORT 1 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809392.m3u8
-#EXTINF:-1 tvg-id="23622" tvg-name="WC┃ SKY SPORT 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SKY SPORT 2 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809393.m3u8
-#EXTINF:-1 tvg-id="23623" tvg-name="WC┃ SKY SPORT 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SKY SPORT 3 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809394.m3u8
-#EXTINF:-1 tvg-id="23624" tvg-name="WC┃ SKY SPORT 4 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SKY SPORT 4 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809395.m3u8
-#EXTINF:-1 tvg-id="23625" tvg-name="WC┃ SUPER SPORTS CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SUPER SPORTS CRICKET HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809391.m3u8
-#EXTINF:-1 tvg-id="23626" tvg-name="WC┃ TEN SPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ TEN SPORTS HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809396.m3u8
-#EXTINF:-1 tvg-id="23627" tvg-name="WC┃ A SPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ A SPORTS HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809397.m3u8
-#EXTINF:-1 tvg-id="23628" tvg-name="WC┃ PTV SPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ PTV SPORTS HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809398.m3u8
-#EXTINF:-1 tvg-id="23629" tvg-name="WC┃ GEO SUPER HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ GEO SUPER HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809399.m3u8
-#EXTINF:-1 tvg-id="23630" tvg-name="WC┃ STARZPLAY CRLIFE 1 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ STARZPLAY CRLIFE 1 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809400.m3u8
-#EXTINF:-1 tvg-id="23631" tvg-name="WC┃ STARZPLAY CRLIFE 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ STARZPLAY CRLIFE 2 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809401.m3u8
-#EXTINF:-1 tvg-id="23632" tvg-name="WC┃ STARZPLAY CRIIICLIFE MAX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ STARZPLAY CRIIICLIFE MAX HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809402.m3u8
-#EXTINF:-1 tvg-id="23633" tvg-name="WC┃ HUB SPORTS 3 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ HUB SPORTS 3 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809403.m3u8
-#EXTINF:-1 tvg-id="23634" tvg-name="WC┃ FLOW SPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ FLOW SPORTS HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809404.m3u8
-#EXTINF:-1 tvg-id="23635" tvg-name="WC┃ RUSH SPORTS HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ RUSH SPORTS HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809405.m3u8
-#EXTINF:-1 tvg-id="23636" tvg-name="WC┃ RUSH SPORTS 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ RUSH SPORTS 2 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809406.m3u8
-#EXTINF:-1 tvg-id="23637" tvg-name="WC┃ SPORTSMAX HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SPORTSMAX HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809407.m3u8
-#EXTINF:-1 tvg-id="23638" tvg-name="WC┃ SPORTSMAX 2 HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SPORTSMAX 2 HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809408.m3u8
-#EXTINF:-1 tvg-id="23639" tvg-name="WC┃ SPORTSMAX CRICKET HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ SPORTSMAX CRICKET HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809409.m3u8
-#EXTINF:-1 tvg-id="23640" tvg-name="WC┃ JIO CRICKET ENGLISH HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ JIO CRICKET ENGLISH HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809411.m3u8
-#EXTINF:-1 tvg-id="23641" tvg-name="WC┃ CRICKET GOLD HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2179bb102cfe31ad.png" group-title="WORLD CRICKET",WC┃ CRICKET GOLD HD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/809410.m3u8
+#EXTINF:-1 tvg-id="471" tvg-name="NL┃ VIAPLAY SCHEMA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY SCHEMA
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D557088%26extension%3Dts%26play_token%3DRY4HqXe1h0
+#EXTINF:-1 tvg-id="472" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 1 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 1 |
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225709%26extension%3Dts%26play_token%3DgFZuQKBIZz
+#EXTINF:-1 tvg-id="473" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 2 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 2 |
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225708%26extension%3Dts%26play_token%3D4XIw7XVUie
+#EXTINF:-1 tvg-id="474" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 3 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 3 |
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225707%26extension%3Dts%26play_token%3D3BY0xuj1S9
+#EXTINF:-1 tvg-id="475" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 4 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 4 |
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225706%26extension%3Dts%26play_token%3DxyXolLBEuB
+#EXTINF:-1 tvg-id="476" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 5 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 5 |
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225705%26extension%3Dts%26play_token%3D9IAk34TJ5O
+#EXTINF:-1 tvg-id="477" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 6 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 6 |
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225704%26extension%3Dts%26play_token%3Dve3T2l8n32
+#EXTINF:-1 tvg-id="478" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 7
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225703%26extension%3Dts%26play_token%3DpGdSUYvlfn
+#EXTINF:-1 tvg-id="479" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 8
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225702%26extension%3Dts%26play_token%3DXgaO2VCrGh
+#EXTINF:-1 tvg-id="480" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 9" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 9
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225701%26extension%3Dts%26play_token%3DW73Ci74lYE
+#EXTINF:-1 tvg-id="481" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 10
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D225700%26extension%3Dts%26play_token%3Dnz5YyXPgmB
+#EXTINF:-1 tvg-id="5002" tvg-name="UK┃ MANCHESTER UNITED F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42e40c732af5e90e.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ MANCHESTER UNITED F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794966_
+#EXTINF:-1 tvg-id="5003" tvg-name="UK┃ MANCHESTER CITY F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0494ccf28700b7a5.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ MANCHESTER CITY F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794965_
+#EXTINF:-1 tvg-id="5004" tvg-name="UK┃ LIVERPOOL F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3a7664c208d320e.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ LIVERPOOL F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794964_
+#EXTINF:-1 tvg-id="5005" tvg-name="UK┃ ARSENAL F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27d7aba29e2dba2b.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ ARSENAL F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794963_
+#EXTINF:-1 tvg-id="5006" tvg-name="UK┃ CHELSEA F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4688e8b0da6cc38b.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ CHELSEA F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794962_
+#EXTINF:-1 tvg-id="5007" tvg-name="UK┃ TOTTENHAM HOTSPUR F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fcd9fccb80f5fac2.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ TOTTENHAM HOTSPUR F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794961_
+#EXTINF:-1 tvg-id="5008" tvg-name="UK┃ NEWCASTLE UNITED F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_335aa150b37594f0.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ NEWCASTLE UNITED F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794960_
+#EXTINF:-1 tvg-id="5009" tvg-name="UK┃ EVERTON F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2400ae3deca20171.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ EVERTON F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794959_
+#EXTINF:-1 tvg-id="5010" tvg-name="UK┃ ASTON VILLA F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_86eafc92a2f397fc.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ ASTON VILLA F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794958_
+#EXTINF:-1 tvg-id="5011" tvg-name="UK┃ A.F.C BOURNEMOUTH (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6751a07e4ca0a970.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ A.F.C BOURNEMOUTH (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794957_
+#EXTINF:-1 tvg-id="5012" tvg-name="UK┃ BRENTFORD F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_390c679a3f6796ed.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ BRENTFORD F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794956_
+#EXTINF:-1 tvg-id="5013" tvg-name="UK┃ BRIGHTON & HOVE ALBION F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_617ab428c3b8734e.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ BRIGHTON & HOVE ALBION F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794955_
+#EXTINF:-1 tvg-id="5014" tvg-name="UK┃ BURNLEY (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_206b6d3621ae3085.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ BURNLEY (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794954_
+#EXTINF:-1 tvg-id="5015" tvg-name="UK┃ CRYSTAL PALACE F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e03436246414713a.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ CRYSTAL PALACE F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F794953_
+#EXTINF:-1 tvg-id="5016" tvg-name="UK┃ FULHAM F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29e3be7044f95973.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ FULHAM F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D794952%26extension%3Dts%26play_token%3Dd6nJB4TDGT
+#EXTINF:-1 tvg-id="5017" tvg-name="UK┃ SUNDERLAND (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_55c00dfda128f218.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ SUNDERLAND (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D794951%26extension%3Dts%26play_token%3DpqV0X0QNhE
+#EXTINF:-1 tvg-id="5018" tvg-name="UK┃ NOTTINGHAM FOREST F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cfa163607a880e31.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ NOTTINGHAM FOREST F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D794950%26extension%3Dts%26play_token%3D77uY3kjHj1
+#EXTINF:-1 tvg-id="5019" tvg-name="UK┃ LEEDS (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e98f0218b5aede0a.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ LEEDS (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D794949%26extension%3Dts%26play_token%3DzWms7HaChG
+#EXTINF:-1 tvg-id="5020" tvg-name="UK┃ WEST HAM UNITED F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2f321a00b0394f60.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ WEST HAM UNITED F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D794948%26extension%3Dts%26play_token%3DMo76R1AH30
+#EXTINF:-1 tvg-id="5021" tvg-name="UK┃ WOLVERHAMPTON WANDERERS F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8918b89b87c72bfc.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ WOLVERHAMPTON WANDERERS F.C (MATCH TIME)
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D794947%26extension%3Dts%26play_token%3DkkYWq8NJKs
+#EXTINF:-1 tvg-id="5022" tvg-name="UK┃ EPL 1 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9f6814ba41700728.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ EPL 1 4K
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1313248%26extension%3Dts%26play_token%3D3wIxJEOTDu
+#EXTINF:-1 tvg-id="5023" tvg-name="UK┃ EPL 2 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b1b12e54bd7415.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ EPL 2 4K
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1313247%26extension%3Dts%26play_token%3DvDBSrALkRa
+#EXTINF:-1 tvg-id="5164" tvg-name="UK┃ HUB PREMIER 2 4K UHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 2 4K UHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314088_
+#EXTINF:-1 tvg-id="5165" tvg-name="UK┃ HUB PREMIER 1 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 1 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314077_
+#EXTINF:-1 tvg-id="5166" tvg-name="UK┃ HUB PREMIER 2 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7e8623d5d27943dd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 2 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314078_
+#EXTINF:-1 tvg-id="5167" tvg-name="UK┃ HUB PREMIER 3 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be3ebe3aff8a247d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 3 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314079_
+#EXTINF:-1 tvg-id="5168" tvg-name="UK┃ HUB PREMIER 4 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dfdfb2682c6c0efd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 4 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314080_
+#EXTINF:-1 tvg-id="5169" tvg-name="UK┃ HUB PREMIER 5 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3b5a69e028b48650.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 5 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314081_
+#EXTINF:-1 tvg-id="5170" tvg-name="UK┃ HUB PREMIER 6 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2bb26fd16f020532.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 6 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314082_
+#EXTINF:-1 tvg-id="5171" tvg-name="UK┃ HUB PREMIER 7 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27535802cb67c16d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 7 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314083_
+#EXTINF:-1 tvg-id="5172" tvg-name="UK┃ HUB PREMIER 8 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f82b68d422080411.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 8 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314084_
+#EXTINF:-1 tvg-id="5173" tvg-name="UK┃ HUB PREMIER 9 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_539b9ee850e5375d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 9 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314085_
+#EXTINF:-1 tvg-id="5174" tvg-name="UK┃ HUB PREMIER 10 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_95acd9796738b850.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 10 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314086_
+#EXTINF:-1 tvg-id="5175" tvg-name="UK┃ HUB PREMIER 11 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad19355a5d777823.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 11 FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314087_
+#EXTINF:-1 tvg-id="21508" tvg-name="HK┃ NOW SPORTS EPL 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW SPORTS EPL 4K
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382836_
+#EXTINF:-1 tvg-id="21509" tvg-name="HK┃ NOW PREMIER SPORTS 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 1
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382835_
+#EXTINF:-1 tvg-id="21510" tvg-name="HK┃ NOW PREMIER SPORTS 2" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 2
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382834_
+#EXTINF:-1 tvg-id="21511" tvg-name="HK┃ NOW PREMIER SPORTS 3" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 3
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382833_
+#EXTINF:-1 tvg-id="21512" tvg-name="HK┃ NOW PREMIER SPORTS 4" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 4
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382832_
+#EXTINF:-1 tvg-id="21513" tvg-name="HK┃ NOW PREMIER SPORTS 5" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 5
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382831_
+#EXTINF:-1 tvg-id="21514" tvg-name="HK┃ NOW PREMIER SPORTS 6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 6
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382830_
+#EXTINF:-1 tvg-id="21515" tvg-name="HK┃ NOW PREMIER SPORTS 7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 7
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382829_
+#EXTINF:-1 tvg-id="21516" tvg-name="HK┃ NOW PREMIER SPORTS 8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 8
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382828_
