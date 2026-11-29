@@ -70,29 +70,30 @@ http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=f
 #EXTINF:-1 tvg-id="5023" tvg-name="UK┃ EPL 2 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b1b12e54bd7415.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ EPL 2 4K
 http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1313247%26extension%3Dts%26play_token%3DvDBSrALkRa
 #EXTINF:-1 tvg-id="5164" tvg-name="UK┃ HUB PREMIER 2 4K UHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 2 4K UHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314088_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314088%26extension%3Dts%26play_token%3DHQ2ooDMV40
 #EXTINF:-1 tvg-id="5165" tvg-name="UK┃ HUB PREMIER 1 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 1 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314077_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314077%26extension%3Dts%26play_token%3DjofMMwMPeg
 #EXTINF:-1 tvg-id="5166" tvg-name="UK┃ HUB PREMIER 2 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7e8623d5d27943dd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 2 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314078_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314078%26extension%3Dts%26play_token%3D2n5cVES8QN
 #EXTINF:-1 tvg-id="5167" tvg-name="UK┃ HUB PREMIER 3 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be3ebe3aff8a247d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 3 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314079_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314079%26extension%3Dts%26play_token%3DMu4ojQ8OpU
 #EXTINF:-1 tvg-id="5168" tvg-name="UK┃ HUB PREMIER 4 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dfdfb2682c6c0efd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 4 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314080_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314080%26extension%3Dts%26play_token%3DJZFxq34Uyr
 #EXTINF:-1 tvg-id="5169" tvg-name="UK┃ HUB PREMIER 5 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3b5a69e028b48650.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 5 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314081_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314081%26extension%3Dts%26play_token%3D1aG6dusHwU
 #EXTINF:-1 tvg-id="5170" tvg-name="UK┃ HUB PREMIER 6 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2bb26fd16f020532.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 6 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314082_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314082%26extension%3Dts%26play_token%3DxSpdx7CJlB
 #EXTINF:-1 tvg-id="5171" tvg-name="UK┃ HUB PREMIER 7 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27535802cb67c16d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 7 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314083_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314083%26extension%3Dts%26play_token%3DHQJbUlfZlR
 #EXTINF:-1 tvg-id="5172" tvg-name="UK┃ HUB PREMIER 8 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f82b68d422080411.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 8 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314084_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314084%26extension%3Dts%26play_token%3DvesJYS19UC
 #EXTINF:-1 tvg-id="5173" tvg-name="UK┃ HUB PREMIER 9 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_539b9ee850e5375d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 9 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314085_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314085%26extension%3Dts%26play_token%3Dgzp1xGvPt5
 #EXTINF:-1 tvg-id="5174" tvg-name="UK┃ HUB PREMIER 10 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_95acd9796738b850.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 10 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314086_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314086%26extension%3Dts%26play_token%3DOEuHe6nnDq
 #EXTINF:-1 tvg-id="5175" tvg-name="UK┃ HUB PREMIER 11 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad19355a5d777823.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 11 FHD
-http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F1314087_
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D1314087%26extension%3Dts%26play_token%3DmG2koGZEOW
+
 #EXTINF:-1 tvg-id="21508" tvg-name="HK┃ NOW SPORTS EPL 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW SPORTS EPL 4K
 http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382836_
 #EXTINF:-1 tvg-id="21509" tvg-name="HK┃ NOW PREMIER SPORTS 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 1
