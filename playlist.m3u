@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="2888" tvg-name="DE┃ SKY SPORT PREMIER LEAGUE RAW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_38db24a05ffe7313.png" group-title="DE┃ SKY SPORT RAW",DE┃ SKY SPORT PREMIER LEAGUE RAW
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D760956%26extension%3Dts%26play_token%3DpRkBX0jdop
+#EXTINF:-1 tvg-id="4638" tvg-name="UK┃ SKY SPORTS PREMIER LEAGUE FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png" group-title="UK┃ SKY SPORTS FHD",UK┃ SKY SPORTS PREMIER LEAGUE FHD
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D394557%26extension%3Dts%26play_token%3Dbou92MOFt0
 #EXTINF:-1 tvg-id="471" tvg-name="NL┃ VIAPLAY SCHEMA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY SCHEMA
 http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D557088%26extension%3Dts%26play_token%3DRY4HqXe1h0
 #EXTINF:-1 tvg-id="472" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 1 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 1 |
@@ -107,3 +111,23 @@ http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=f
 http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382829_
 #EXTINF:-1 tvg-id="21516" tvg-name="HK┃ NOW PREMIER SPORTS 8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 8
 http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Flocalhost%2Fch%2F382828_
+#EXTINF:-1 tvg-id="4439" tvg-name="UK┃ SKY SPORTS+ EVENT 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 1
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870303%26extension%3Dts%26play_token%3Dsv8YQbpfj8
+#EXTINF:-1 tvg-id="4440" tvg-name="UK┃ SKY SPORTS+ EVENT 2" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 2
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870302%26extension%3Dts%26play_token%3DxJRCYK2YV5
+#EXTINF:-1 tvg-id="4441" tvg-name="UK┃ SKY SPORTS+ EVENT 3" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 3
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870301%26extension%3Dts%26play_token%3DiVKfuBUtDN
+#EXTINF:-1 tvg-id="4442" tvg-name="UK┃ SKY SPORTS+ EVENT 4" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 4
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870300%26extension%3Dts%26play_token%3Dq7BoYtDY4D
+#EXTINF:-1 tvg-id="4443" tvg-name="UK┃ SKY SPORTS+ EVENT 5" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 5
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870299%26extension%3Dts%26play_token%3DeGOtwbe0ai
+#EXTINF:-1 tvg-id="4444" tvg-name="UK┃ SKY SPORTS+ EVENT 6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 6
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870298%26extension%3Dts%26play_token%3D3seVOl50QW
+#EXTINF:-1 tvg-id="4445" tvg-name="UK┃ SKY SPORTS+ EVENT 7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 7
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870297%26extension%3Dts%26play_token%3DUey12UGjFt
+#EXTINF:-1 tvg-id="4446" tvg-name="UK┃ SKY SPORTS+ EVENT 8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 8
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870296%26extension%3Dts%26play_token%3DIBOJTG9TbA
+#EXTINF:-1 tvg-id="4447" tvg-name="UK┃ SKY SPORTS+ EVENT 9" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 9
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870295%26extension%3Dts%26play_token%3DB4SgwlCY73
+#EXTINF:-1 tvg-id="4448" tvg-name="UK┃ SKY SPORTS+ EVENT 10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 10
+http://main.light-ott.net/play/live.php?mac=00%3A1A%3A79%3A1D%3A12%3A35&stream=ffmpeg+http%3A%2F%2Fmain.light-ott.net%3A80%2Fplay%2Flive.php%3Fmac%3D00%3A1A%3A79%3A1D%3A12%3A35%26stream%3D870294%26extension%3Dts%26play_token%3DNblpNqzUIs
