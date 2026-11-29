@@ -12,7 +12,7 @@ SUBFOLDER = "EPL"  # অন্য ফোল্ডারে রাখতে চ�
 
 TARGET_DIR = os.path.join(BASE_DIR, SUBFOLDER) if SUBFOLDER else BASE_DIR
 GITHUB_RAW_BASE = (
-    f"https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/WC-CRICKET/"
+    f"https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/"
 )
 
 
