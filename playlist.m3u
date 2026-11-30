@@ -1,133 +1,59 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="2888" tvg-name="DE┃ SKY SPORT PREMIER LEAGUE RAW" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_38db24a05ffe7313.png" group-title="DE┃ SKY SPORT RAW",DE┃ SKY SPORT PREMIER LEAGUE RAW
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/760956.m3u8
-#EXTINF:-1 tvg-id="4638" tvg-name="UK┃ SKY SPORTS PREMIER LEAGUE FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4dd02e7d21443650.png" group-title="UK┃ SKY SPORTS FHD",UK┃ SKY SPORTS PREMIER LEAGUE FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/394557.m3u8
-#EXTINF:-1 tvg-id="471" tvg-name="NL┃ VIAPLAY SCHEMA" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY SCHEMA
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/557088.m3u8
-#EXTINF:-1 tvg-id="472" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 1 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 1 |
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225709.m3u8
-#EXTINF:-1 tvg-id="473" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 2 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 2 |
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225708.m3u8
-#EXTINF:-1 tvg-id="474" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 3 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 3 |
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225707.m3u8
-#EXTINF:-1 tvg-id="475" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 4 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 4 |
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225706.m3u8
-#EXTINF:-1 tvg-id="476" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 5 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 5 |
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225705.m3u8
-#EXTINF:-1 tvg-id="477" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 6 |" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 6 |
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225704.m3u8
-#EXTINF:-1 tvg-id="478" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 7
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225703.m3u8
-#EXTINF:-1 tvg-id="479" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 8
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225702.m3u8
-#EXTINF:-1 tvg-id="480" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 9" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 9
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225701.m3u8
-#EXTINF:-1 tvg-id="481" tvg-name="NL┃ VIAPLAY PREMIER LEAGUE 10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_a12810ea97451977.png" group-title="NL┃ VIAPLAY PREMIER LEAGUE",NL┃ VIAPLAY PREMIER LEAGUE 10
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/225700.m3u8
-#EXTINF:-1 tvg-id="5002" tvg-name="UK┃ MANCHESTER UNITED F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_42e40c732af5e90e.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ MANCHESTER UNITED F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794966.m3u8
-#EXTINF:-1 tvg-id="5003" tvg-name="UK┃ MANCHESTER CITY F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_0494ccf28700b7a5.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ MANCHESTER CITY F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794965.m3u8
-#EXTINF:-1 tvg-id="5004" tvg-name="UK┃ LIVERPOOL F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f3a7664c208d320e.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ LIVERPOOL F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794964.m3u8
-#EXTINF:-1 tvg-id="5005" tvg-name="UK┃ ARSENAL F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27d7aba29e2dba2b.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ ARSENAL F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794963.m3u8
-#EXTINF:-1 tvg-id="5006" tvg-name="UK┃ CHELSEA F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4688e8b0da6cc38b.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ CHELSEA F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794962.m3u8
-#EXTINF:-1 tvg-id="5007" tvg-name="UK┃ TOTTENHAM HOTSPUR F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_fcd9fccb80f5fac2.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ TOTTENHAM HOTSPUR F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794961.m3u8
-#EXTINF:-1 tvg-id="5008" tvg-name="UK┃ NEWCASTLE UNITED F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_335aa150b37594f0.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ NEWCASTLE UNITED F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794960.m3u8
-#EXTINF:-1 tvg-id="5009" tvg-name="UK┃ EVERTON F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2400ae3deca20171.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ EVERTON F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794959.m3u8
-#EXTINF:-1 tvg-id="5010" tvg-name="UK┃ ASTON VILLA F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_86eafc92a2f397fc.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ ASTON VILLA F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794958.m3u8
-#EXTINF:-1 tvg-id="5011" tvg-name="UK┃ A.F.C BOURNEMOUTH (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_6751a07e4ca0a970.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ A.F.C BOURNEMOUTH (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794957.m3u8
-#EXTINF:-1 tvg-id="5012" tvg-name="UK┃ BRENTFORD F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_390c679a3f6796ed.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ BRENTFORD F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794956.m3u8
-#EXTINF:-1 tvg-id="5013" tvg-name="UK┃ BRIGHTON & HOVE ALBION F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_617ab428c3b8734e.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ BRIGHTON & HOVE ALBION F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794955.m3u8
-#EXTINF:-1 tvg-id="5014" tvg-name="UK┃ BURNLEY (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_206b6d3621ae3085.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ BURNLEY (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794954.m3u8
-#EXTINF:-1 tvg-id="5015" tvg-name="UK┃ CRYSTAL PALACE F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e03436246414713a.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ CRYSTAL PALACE F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794953.m3u8
-#EXTINF:-1 tvg-id="5016" tvg-name="UK┃ FULHAM F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_29e3be7044f95973.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ FULHAM F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794952.m3u8
-#EXTINF:-1 tvg-id="5017" tvg-name="UK┃ SUNDERLAND (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_55c00dfda128f218.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ SUNDERLAND (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794951.m3u8
-#EXTINF:-1 tvg-id="5018" tvg-name="UK┃ NOTTINGHAM FOREST F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_cfa163607a880e31.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ NOTTINGHAM FOREST F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794950.m3u8
-#EXTINF:-1 tvg-id="5019" tvg-name="UK┃ LEEDS (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_e98f0218b5aede0a.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ LEEDS (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794949.m3u8
-#EXTINF:-1 tvg-id="5020" tvg-name="UK┃ WEST HAM UNITED F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2f321a00b0394f60.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ WEST HAM UNITED F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794948.m3u8
-#EXTINF:-1 tvg-id="5021" tvg-name="UK┃ WOLVERHAMPTON WANDERERS F.C (MATCH TIME)" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_8918b89b87c72bfc.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ WOLVERHAMPTON WANDERERS F.C (MATCH TIME)
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/794947.m3u8
-#EXTINF:-1 tvg-id="5022" tvg-name="UK┃ EPL 1 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_9f6814ba41700728.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ EPL 1 4K
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1313248.m3u8
-#EXTINF:-1 tvg-id="5023" tvg-name="UK┃ EPL 2 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_56b1b12e54bd7415.png" group-title="UK┃ EPL PREMIER LEAGUE TEAMS",UK┃ EPL 2 4K
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1313247.m3u8
-#EXTINF:-1 tvg-id="5164" tvg-name="UK┃ HUB PREMIER 2 4K UHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 2 4K UHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314088.m3u8
-#EXTINF:-1 tvg-id="5165" tvg-name="UK┃ HUB PREMIER 1 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32350b3f80ef09cd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 1 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314077.m3u8
-#EXTINF:-1 tvg-id="5166" tvg-name="UK┃ HUB PREMIER 2 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_7e8623d5d27943dd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 2 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314078.m3u8
-#EXTINF:-1 tvg-id="5167" tvg-name="UK┃ HUB PREMIER 3 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_be3ebe3aff8a247d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 3 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314079.m3u8
-#EXTINF:-1 tvg-id="5168" tvg-name="UK┃ HUB PREMIER 4 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_dfdfb2682c6c0efd.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 4 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314080.m3u8
-#EXTINF:-1 tvg-id="5169" tvg-name="UK┃ HUB PREMIER 5 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_3b5a69e028b48650.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 5 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314081.m3u8
-#EXTINF:-1 tvg-id="5170" tvg-name="UK┃ HUB PREMIER 6 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_2bb26fd16f020532.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 6 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314082.m3u8
-#EXTINF:-1 tvg-id="5171" tvg-name="UK┃ HUB PREMIER 7 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_27535802cb67c16d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 7 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314083.m3u8
-#EXTINF:-1 tvg-id="5172" tvg-name="UK┃ HUB PREMIER 8 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_f82b68d422080411.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 8 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314084.m3u8
-#EXTINF:-1 tvg-id="5173" tvg-name="UK┃ HUB PREMIER 9 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_539b9ee850e5375d.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 9 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314085.m3u8
-#EXTINF:-1 tvg-id="5174" tvg-name="UK┃ HUB PREMIER 10 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_95acd9796738b850.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 10 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314086.m3u8
-#EXTINF:-1 tvg-id="5175" tvg-name="UK┃ HUB PREMIER 11 FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_ad19355a5d777823.png" group-title="UK┃ HUB PREMIER PPV",UK┃ HUB PREMIER 11 FHD
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/1314087.m3u8
-#EXTINF:-1 tvg-id="21508" tvg-name="HK┃ NOW SPORTS EPL 4K" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW SPORTS EPL 4K
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382836.m3u8
-#EXTINF:-1 tvg-id="21509" tvg-name="HK┃ NOW PREMIER SPORTS 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 1
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382835.m3u8
-#EXTINF:-1 tvg-id="21510" tvg-name="HK┃ NOW PREMIER SPORTS 2" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 2
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382834.m3u8
-#EXTINF:-1 tvg-id="21511" tvg-name="HK┃ NOW PREMIER SPORTS 3" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 3
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382833.m3u8
-#EXTINF:-1 tvg-id="21512" tvg-name="HK┃ NOW PREMIER SPORTS 4" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 4
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382832.m3u8
-#EXTINF:-1 tvg-id="21513" tvg-name="HK┃ NOW PREMIER SPORTS 5" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 5
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382831.m3u8
-#EXTINF:-1 tvg-id="21514" tvg-name="HK┃ NOW PREMIER SPORTS 6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 6
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382830.m3u8
-#EXTINF:-1 tvg-id="21515" tvg-name="HK┃ NOW PREMIER SPORTS 7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 7
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382829.m3u8
-#EXTINF:-1 tvg-id="21516" tvg-name="HK┃ NOW PREMIER SPORTS 8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_4a2a81464d555c52.png" group-title="ASIA┃ HONG KONG",HK┃ NOW PREMIER SPORTS 8
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/382828.m3u8
-#EXTINF:-1 tvg-id="4439" tvg-name="UK┃ SKY SPORTS+ EVENT 1" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 1
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870303.m3u8
-#EXTINF:-1 tvg-id="4440" tvg-name="UK┃ SKY SPORTS+ EVENT 2" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 2
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870302.m3u8
-#EXTINF:-1 tvg-id="4441" tvg-name="UK┃ SKY SPORTS+ EVENT 3" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 3
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870301.m3u8
-#EXTINF:-1 tvg-id="4442" tvg-name="UK┃ SKY SPORTS+ EVENT 4" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 4
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870300.m3u8
-#EXTINF:-1 tvg-id="4443" tvg-name="UK┃ SKY SPORTS+ EVENT 5" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 5
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870299.m3u8
-#EXTINF:-1 tvg-id="4444" tvg-name="UK┃ SKY SPORTS+ EVENT 6" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 6
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870298.m3u8
-#EXTINF:-1 tvg-id="4445" tvg-name="UK┃ SKY SPORTS+ EVENT 7" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 7
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870297.m3u8
-#EXTINF:-1 tvg-id="4446" tvg-name="UK┃ SKY SPORTS+ EVENT 8" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 8
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870296.m3u8
-#EXTINF:-1 tvg-id="4447" tvg-name="UK┃ SKY SPORTS+ EVENT 9" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 9
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870295.m3u8
-#EXTINF:-1 tvg-id="4448" tvg-name="UK┃ SKY SPORTS+ EVENT 10" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_500241ec14da1f0d.png" group-title="UK┃ SKY SPORTS+ PPV",UK┃ SKY SPORTS+ EVENT 10
-https://raw.githubusercontent.com/stablesports711-hue/stable-sports-movie/refs/heads/main/IPTV/EPL/870294.m3u8
+
+# ==========================================
+# Playlist: SonyLIV Sports Event Info
+# Last Update: 10:01 AM 30-11-2026
+# Owner: Md Sohanur Rahman Hady
+# ==========================================
+
+# --- Live Match: 2nd Test - Day 4 - 30 Nov 2026 ---
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Alpha - Fistly]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Alpha - Amazon]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Alpha - Akamai]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Alpha - Cloudfront 1]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Alpha - Cloudfront 2]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h9prp9ojck/out/v1/5debeb3e998c4ef69f69f044c3e2e6c9/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Bravo - Fistly]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Bravo - Amazon]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Bravo - Akamai]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Bravo - Cloudfront 1]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e1ca96c2-052e-4c64-8396-da2bc133de95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="SonyLIV Live",2nd Test - Day 4 - 30 Nov 2026 [Bravo - Cloudfront 2]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97c3b7b8cef4db4f59ab9b91b2c69a68:ef22d247c65a0f8ead4de2fbdcbccea4
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/6tadqek1eu/out/v1/4365d33ca8ce46a599e711cb98661bf6/cenc.mpd
