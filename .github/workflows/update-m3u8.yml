@@ -2,10 +2,6 @@ name: Update M3U8 Links
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "update_m3u8.py"
-      - "**.m3u8"
 
 permissions:
   contents: write
