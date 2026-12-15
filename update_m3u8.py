@@ -2,8 +2,8 @@ from pathlib import Path
 import re
 from urllib.parse import parse_qs, urlsplit
 
-NEW_BASE_URL = "http://main.light-ott.net"
-NEW_MAC = "00:1A:79:1D:12:35"
+NEW_BASE_URL = "http://line.mag7070.eu:80"
+NEW_MAC = "00:1B:79:39:03:73"
 
 FORMAT_OPTIONS = [
     {
