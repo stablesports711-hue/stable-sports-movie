@@ -1,3 +1,3 @@
 7#EXTM3U
 #EXT-X-VERSION:3
-http://line.mag7070.eu:80/live/stablesportstv/asrafulislam/mono.m3u8?mac=00:1B:79:39:03:73
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=mono&extension=m3u8

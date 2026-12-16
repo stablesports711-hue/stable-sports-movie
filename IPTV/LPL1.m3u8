@@ -3,4 +3,4 @@
 #EXT-X-TARGETDURATION:49
 #EXT-X-MEDIA-SEQUENCE:0
 #EXTINF:49.0,
-http://line.mag7070.eu:80/live/stablesportstv/asrafulislam/master.m3u8?mac=00:1B:79:39:03:73
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=master&extension=m3u8
