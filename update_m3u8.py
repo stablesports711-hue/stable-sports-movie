@@ -8,12 +8,12 @@ NEW_MAC = "00:1B:79:39:03:73"
 FORMAT_OPTIONS = [
     {
         "name": "format_1_live_m3u8",
-        "enabled": True,
+        "enabled": False,
         "template": "{base_url}/live/stablesportstv/asrafulislam/{stream}.m3u8?mac={mac}",
     },
     {
         "name": "format_2_play_php",
-        "enabled": False,
+        "enabled": True,
         "template": "{base_url}/play/live.php?mac={mac}&stream={stream}&extension=m3u8",
     },
 ]
